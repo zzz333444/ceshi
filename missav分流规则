@@ -1,0 +1,7 @@
+# MissAV 分流规则（Loon 远程规则集）
+# 在 Loon 里添加为远程规则时，策略选你的代理节点组即可
+DOMAIN-SUFFIX,missav.ws
+DOMAIN-SUFFIX,missavt.com
+DOMAIN-SUFFIX,missav.com
+DOMAIN-SUFFIX,missav.to
+DOMAIN-SUFFIX,missav.ai
