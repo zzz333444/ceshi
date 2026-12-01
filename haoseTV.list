@@ -1,0 +1,12 @@
+[Proxy Group]
+日本自动 = url-test, 日本01, 日本02, 日本03, url = http://www.gstatic.com/generate_204, interval = 600, tolerance = 50
+好色TV = select, 日本自动, 日本01, 日本02, 日本03
+[Rule]
+DOMAIN-SUFFIX,hsex.icu,好色TV
+DOMAIN-SUFFIX,hdcdn.store,好色TV
+DOMAIN-SUFFIX,tengxuny.com,好色TV
+DOMAIN-SUFFIX,whitetrafsa.com,REJECT
+DOMAIN-SUFFIX,tscprts.com,REJECT
+DOMAIN-SUFFIX,mayzaent.com,REJECT
+DOMAIN-SUFFIX,hasex.cfd,REJECT
+DOMAIN-SUFFIX,6666ai.top,REJECT
